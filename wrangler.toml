@@ -2,6 +2,9 @@ name = "daily-bilingual-quote-bot"
 main = "src/index.js"
 compatibility_date = "2026-12-01"
 
+[ai]
+binding = "AI"
+
 [triggers]
 # 23:30 UTC = 05:00 AM IST every day
 crons = ["30 23 * * *"]
